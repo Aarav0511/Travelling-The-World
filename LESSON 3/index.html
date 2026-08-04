@@ -1,0 +1,204 @@
+<html>
+    <head>
+<title>Travelling Web Page</title>
+<!--Bootstrap4 CDN -->
+   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+
+<link rel="stylesheet"href="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/style.css">
+
+
+
+
+
+
+
+
+    <!--Use this for Carousel-->
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
+    <!--USe this for lightbox-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.8.2/css/lightbox.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.8.2/js/lightbox.min.js"></script>
+
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-md bg-dark navbar-dark fixed-top">
+            <a class="navbar-brand"
+            href="#">
+            <img class="img-fluid"
+            src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/icons8-airplane-96.png"
+            width="30"height="30">
+            
+        </a>
+        <button class="navbar-toggler"
+        type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+        <!-- This is our Wrapper Div-->
+
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item">
+                <a class="nav-link"href="#WHAT">
+                    WHO</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link"href="#divWhat">
+                WHAT
+                        </a>
+
+                    </li>
+                <li class="nav-item">
+                    <a class="nav-link"href="#divWhere">
+                        WHERE
+                    </a>
+                </li>
+
+        </ul>
+    </div>
+        </nav>
+        <div id="myCarousel"class="carousel slide" data-ride="carousel">
+
+            <!--Indicators-->
+            <ul class="carousel-indicators">
+                <li data-target="#myCarousel" data-slide-to="0"></li>
+                <li data-target="#myCarousel" data-slide-to="1" class="active">
+                    
+                </li>
+                <li data-target="#myCarousel" data-slide-to="2"></li>
+            </ul>
+
+            <div class="carousel-inner">
+                <div class="carousel-item">
+                    <img
+                    src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Emirates A350.avif"
+                    alt="Travel">
+                </div>
+                <div class="carousel-item active">
+<img 
+src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Travelling.png"
+alt="Traveelling">
+                </div>
+                <div class="carousel-item">
+                    <img src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/ITC GRAND BHARAT.png"
+                    alt="ITC Grand Bharat">
+                </div>
+            </div>
+            <!--Left and right controls-->
+            <a class="carousel-control-prev"href="#myCarousel"data-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+            <a class="carousel-control-next"href="#myCarousel"data-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+        <!--Lightbox-->
+        <div id="gallery-lightbox"
+        class="row"data-toggle="modal"
+        data-target="#modal">
+    <div class="col-md-4 col-lg-3">
+        <img class="w-100"
+        src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Mountains.jpg"alt="First slide"data-target="#carousel"
+        data-slide-to="0">
+    </div>
+    <div class="col-md-4 col-lg-3">
+        <img class="w-100"
+        src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Emirates A350.avif" alt="First slide" data-target="#carousel"
+        data-slide-to="1">
+    </div>
+    <div class="col-md-4 col-lg-3">
+        <img class="w-100"
+        src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Travelling 2.webp"
+        alt="First slide" data-target="#carousel"data-slide-to="2">
+    </div>
+    <div class="col-md-4 col-lg-3">
+<img class="w-100"
+src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Travelling 3.jpg"
+alt="First slide" data-target="#carousel"data-slide-to="3">
+</div>
+    </div>
+    <div class="modal" id="modal">
+<div class="modal-dialog">
+    <div class="modal-content bg-transparent">
+        <div id="carousel"
+        class="carousel slide" data-ride="false">
+    <div class="carousel-item active">
+        <img class="w-100"
+        src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Mountains.jpg" alt="First slide">
+    </div>
+    <div class="carousel-item">
+        <img class="w-100"
+        src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Emirates A350.avif" alt="Second slide">
+    </div>
+     <div class="carousel-item">
+        <img class="w-100"
+        src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Travelling 2.webp" alt="Third slide">
+    </div>
+    <div class="carousel-item">
+        <img class="w-100"
+        src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Travelling 3.jpg" alt="Fourth Slide">
+    </div>
+    </div>
+    <!--Left and right controls-->
+            <a class="carousel-control-prev"href="#carousel"data-slide="prev" role="button">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </a>
+            <a class="carousel-control-next"href="#carousel"data-slide="next" role="button">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </a>
+    </div>
+</div>
+    </div>
+    <!--First Container-->
+    <div class="container-fluid bg-1 text-center" id="WHAT">
+        <h3 class="margin">WHO AM I?</h3>
+        <img
+        src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Travelling 1.jpg"
+        class="img-fluid rounded-circle margin" style="display:inline"
+        alt="Traveller"
+        width="350" height="450">
+        <h3><em>
+I'm a Traveller
+        </em>
+        </em></h3>
+    </div>
+    <!--Second Container-->
+    <div class="container-fluid bg-4 text-center" id="divWhat">
+        <h3 class="margin">What Am I</h3>
+        <p>
+            Travelling is an amazing adventure, and Dubai is the ultimate dream destination because it blends giant modern wonders with exciting desert traditions. From standing high up in the Burj Khalifa to riding fast jeeps over the golden sand dunes, every single moment feels bright, new, and full of magic.
+        </p>
+        <a href="#" class="btn btn-outline-secondary">
+            <span class="fas fa-search"></span> Search
+        </a>
+    </div>
+    <!-- Third Container (Grid) -->
+     <div class="container-fluid bg-3 text-center" id="divWhere">
+        <h3 class="margin">Where To Find Me?</h3><br>
+        <div class="row">
+        <div class="col-sm-4 imgDiv">
+            <p>Find me in the airport.I love travelling and always find time to explore</p>
+            <img
+            src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Airport.png" alt="Travelling" class="img-responsive" style="width:100%">
+        </div>
+<div class="col-sm-4 imgDiv">
+    <p>Find those amusement parks! Find the amusement parks and you will find me! I love having fun</p>
+    <img 
+    src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/Amusement parks.jpg" alt="Amusement Parks"  class="img-responsive" style="width: 100%">
+</div>
+<div class="col-sm-4 imgDiv">
+    <p>Food is life. I love eating food when im in a new country. I spend my time trying new dishes.</p>
+    <img
+    src="C:/Users/91997/Desktop/Advanced Web Devlopment/LESSON 3/IMAGES/food.jpg" alt="food" class="img-responsive" style="width:100%;">
+</div>
+     </div>
+     </div>
+     <!--Footer-->
+     <footer class="container-fluid bg-4 text-center">
+        <p>Webpage Made By Aarav </p>
+     </footer>
+    </body>
+</html>
